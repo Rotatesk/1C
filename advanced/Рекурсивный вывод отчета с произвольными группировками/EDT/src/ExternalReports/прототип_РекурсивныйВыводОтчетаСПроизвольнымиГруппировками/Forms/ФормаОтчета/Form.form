@@ -75,7 +75,7 @@
     <items xsi:type="form:FormField">
       <name>ТабГруппировокИмяСтроки</name>
       <id>19</id>
-      <visible>true</visible>
+      <visible>false</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
@@ -326,7 +326,7 @@
       </userVisible>
       <autoFill>true</autoFill>
     </contextMenu>
-    <changeRowSet>true</changeRowSet>
+    <changeRowSet>false</changeRowSet>
     <changeRowOrder>true</changeRowOrder>
     <autoMaxWidth>true</autoMaxWidth>
     <autoMaxHeight>true</autoMaxHeight>
@@ -339,7 +339,7 @@
     <verticalScrollBar>AutoUse</verticalScrollBar>
     <horizontalLines>true</horizontalLines>
     <verticalLines>true</verticalLines>
-    <autoInsertNewRow>true</autoInsertNewRow>
+    <autoInsertNewRow>false</autoInsertNewRow>
     <searchOnInput>Auto</searchOnInput>
     <initialListView>Auto</initialListView>
     <horizontalStretch>true</horizontalStretch>
