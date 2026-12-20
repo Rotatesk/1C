@@ -12,12 +12,10 @@
       <segments>ТабГруппировок</segments>
     </dataPath>
     <titleLocation>None</titleLocation>
-    <excludedCommands>Add</excludedCommands>
     <excludedCommands>CancelSearch</excludedCommands>
     <excludedCommands>Change</excludedCommands>
     <excludedCommands>Copy</excludedCommands>
     <excludedCommands>CopyToClipboard</excludedCommands>
-    <excludedCommands>Delete</excludedCommands>
     <excludedCommands>EndEdit</excludedCommands>
     <excludedCommands>Find</excludedCommands>
     <excludedCommands>FindByCurrentValue</excludedCommands>
@@ -579,7 +577,9 @@
       <value>Данные отчета</value>
     </title>
     <id>4</id>
-    <valueType/>
+    <valueType>
+      <types>ValueStorage</types>
+    </valueType>
     <view>
       <common>true</common>
     </view>
